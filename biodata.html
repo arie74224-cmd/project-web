@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Biodata Dua Orang</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600&display=swap">
+<style>
+:root{box-sizing:border-box;--bg:#eef1f4;--surface:#fafbfc;--ink:#1d2433;--muted:#5a6376;--line:#d2d8e0;--a:#c23a54;--b:#2a7fa6;
+--serif:"DM Serif Display",Georgia,serif;--sans:"DM Sans",system-ui,-apple-system,sans-serif;
+padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111723;--surface:#1b2333;--ink:#eef1f6;--muted:#a7b0c2;--line:#2d374c;--a:#f08aa0;--b:#6cc0e6}}
+:root[data-theme="dark"]{--bg:#111723;--surface:#1b2333;--ink:#eef1f6;--muted:#a7b0c2;--line:#2d374c;--a:#f08aa0;--b:#6cc0e6}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--sans)}
+:focus-visible{outline:2px solid var(--b);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+header{padding:2.5rem 0 2rem}
+h1{font:400 clamp(2.2rem,6vw,3.6rem)/1.1 var(--serif);margin:0 0 .5rem}
+header p{color:var(--muted);margin:0;max-width:34rem}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;padding-bottom:3rem}
+.card{background:var(--surface);border-top:6px solid var(--c);padding:1.75rem}
+.card:nth-child(1){--c:var(--a)}.card:nth-child(2){--c:var(--b)}
+.avatar{width:7rem;height:7rem;border-radius:50%;background:var(--c);color:var(--bg);display:grid;place-items:center;font:400 2.4rem var(--serif);margin-bottom:.9rem;overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.pbtns{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.1rem}
+.pbtns [hidden]{display:none}
+.pbtns button{font:500 .95rem var(--sans);min-height:44px;padding:.4rem 1rem;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;cursor:pointer}
+.pbtns button:hover{border-color:var(--c)}
+.card h2{font:400 1.8rem/1.2 var(--serif);margin:0}
+.card .nick{color:var(--c);font-weight:600;margin:.1rem 0 1rem}
+.quote{font:italic 400 1.05rem var(--serif);color:var(--muted);margin:0 0 1.25rem;padding-left:.9rem;border-left:3px solid var(--c)}
+dl{margin:0;display:grid;grid-template-columns:8rem 1fr;gap:.55rem .75rem}
+dt{color:var(--muted)}dd{margin:0;overflow-wrap:anywhere}
+section{padding:2.5rem 0 3.5rem;border-top:1px solid var(--line)}
+h3{font:400 1.8rem var(--serif);margin:0 0 1rem}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:30rem}
+th,td{text-align:left;padding:.8rem 1rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--muted);width:9rem}
+thead th{color:var(--ink)}
+thead th:nth-child(2){border-bottom:3px solid var(--a)}thead th:nth-child(3){border-bottom:3px solid var(--b)}
+footer{padding:0 0 3rem;color:var(--muted);font-size:.95rem}
+@media (max-width:720px){.cards{grid-template-columns:1fr}.card{padding:1.25rem}dl{grid-template-columns:7rem 1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Biodata</h1>
+    <p>Perkenalan singkat dua orang. Ketuk Tambah foto pada kartu untuk memasang foto, dan ganti isi data pada daftar <code>P</code> di bagian script untuk memakai informasi Anda sendiri.</p>
+  </header>
+  <main>
+    <div class="cards" id="cards"></div>
+    <section aria-labelledby="h-banding">
+      <h3 id="h-banding">Sekilas berdampingan</h3>
+      <div class="scroll"><table id="tabel"></table></div>
+    </section>
+  </main>
+  <footer>Data pada halaman ini hanya contoh fiktif. Foto hanya tersimpan di peramban perangkat ini dan tidak diunggah ke mana pun.</footer>
+</div>
+
+<script>
+(function(){
+  /* Ubah data di sini */
+  var P=[
+    {nama:"Muhammad Rehan Pratama",panggilan:"Rehan",ttl:"surabaya, 8 November 2010",kota:"Surabaya",status:"Pelajar",hobi:"Menggambar, membaca novel, berkebun",motto:"Pelan-pelan asal sampai."},
+    {nama:"Ari kurniawan",panggilan:"Ari",ttl:"Surabaya, 4 April 2010",kota:"Surabaya",status:"pelajar",hobi:"Bersepeda, memasak, fotografi",motto:"Belajar sedikit setiap hari."}
+  ];
+  var F=[["ttl","Tempat, tanggal lahir"],["kota","Kota tinggal"],["kerja","Pekerjaan"],["hobi","Hobi"],["kontak","Kontak"]];
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+  function ini(n){return n.split(" ").slice(0,2).map(function(w){return w.charAt(0)}).join("").toUpperCase()}
+  document.getElementById("cards").innerHTML=P.map(function(p,i){
+    return '<article class="card" data-i="'+i+'"><div class="avatar" role="img" aria-label="Foto '+esc(p.panggilan)+'">'+esc(ini(p.nama))+'</div>'+
+      '<div class="pbtns"><button type="button" class="add">Tambah foto</button><button type="button" class="del" hidden>Hapus foto</button><input type="file" accept="image/*" hidden></div>'+
+      '<h2>'+esc(p.nama)+'</h2><div class="nick">Panggilan: '+esc(p.panggilan)+'</div>'+
+      '<p class="quote">“'+esc(p.motto)+'”</p><dl>'+
+      F.map(function(f){return '<dt>'+f[1]+'</dt><dd>'+esc(p[f[0]])+'</dd>'}).join("")+'</dl></article>';
+  }).join("");
+  var KEY="biodata-foto-";
+  function show(card,url){
+    var av=card.querySelector(".avatar");
+    av.textContent="";
+    if(url){var im=document.createElement("img");im.alt="";im.src=url;av.appendChild(im)}else{av.textContent=ini(P[card.dataset.i].nama)}
+    card.querySelector(".add").textContent=url?"Ganti foto":"Tambah foto";
+    card.querySelector(".del").hidden=!url;
+  }
+  Array.prototype.forEach.call(document.querySelectorAll(".card"),function(card){
+    var i=card.dataset.i,inp=card.querySelector("input");
+    try{var s=localStorage.getItem(KEY+i);if(s)show(card,s)}catch(e){}
+    card.querySelector(".add").addEventListener("click",function(){inp.click()});
+    card.querySelector(".del").addEventListener("click",function(){try{localStorage.removeItem(KEY+i)}catch(e){}show(card,null)});
+    inp.addEventListener("change",function(){
+      var f=inp.files&&inp.files[0];
+      if(!f||f.type.indexOf("image/")!==0)return;
+      var r=new FileReader();
+      r.onload=function(){
+        var im=new Image();
+        im.onload=function(){
+          var n=400,c=document.createElement("canvas");c.width=c.height=n;
+          var m=Math.min(im.width,im.height),sx=(im.width-m)/2,sy=(im.height-m)/2;
+          c.getContext("2d").drawImage(im,sx,sy,m,m,0,0,n,n);
+          var url=c.toDataURL("image/jpeg",.85);
+          show(card,url);
+          try{localStorage.setItem(KEY+i,url)}catch(e){}
+          inp.value="";
+        };
+        im.src=r.result;
+      };
+      r.readAsDataURL(f);
+    });
+  });
+  document.getElementById("tabel").innerHTML=
+    '<thead><tr><th scope="col"></th>'+P.map(function(p){return '<th scope="col">'+esc(p.panggilan)+'</th>'}).join("")+'</tr></thead><tbody>'+
+    F.concat([["motto","Motto"]]).map(function(f){
+      return '<tr><th scope="row">'+f[1]+'</th>'+P.map(function(p){return '<td>'+esc(p[f[0]])+'</td>'}).join("")+'</tr>';
+    }).join("")+'</tbody>';
+})();
+</script>
+</body>
+</html>

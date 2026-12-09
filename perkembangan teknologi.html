@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Perkembangan Teknologi — Dari Mesin Uap hingga AI</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{box-sizing:border-box;--bg:#eceef3;--surface:#f8f9fc;--ink:#12151f;--muted:#545b6e;--blue:#2b4cff;--amber:#f2a900;--line:#cdd1dc;
+--sans:"Familjen Grotesk",system-ui,-apple-system,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1118;--surface:#171b27;--ink:#eef0f6;--muted:#a3abbf;--blue:#8aa0ff;--amber:#ffc83d;--line:#2a3144}}
+:root[data-theme="dark"]{--bg:#0e1118;--surface:#171b27;--ink:#eef0f6;--muted:#a3abbf;--blue:#8aa0ff;--amber:#ffc83d;--line:#2a3144}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--sans)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.wrap{max-width:66rem;margin:0 auto;padding:0 1.25rem}
+.top{padding:1.25rem 0;font:700 1.2rem var(--sans)}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:2.5rem;align-items:center;padding:2.5rem 0 3.5rem}
+h1{font:700 clamp(2.4rem,6.5vw,4.4rem)/1.05 var(--sans);margin:0 0 1.1rem;letter-spacing:-.02em}
+.hero p{color:var(--muted);max-width:31rem;margin:0}
+.hero svg{width:100%;max-width:21rem;margin:0 auto;display:block}
+section{padding:3rem 0;border-top:1px solid var(--line)}
+h2{font:700 clamp(1.7rem,4vw,2.4rem)/1.1 var(--sans);margin:0 0 .6rem;letter-spacing:-.01em}
+.lead{color:var(--muted);max-width:34rem;margin:0 0 1.75rem}
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.25rem}
+.tabs button{font:500 1rem var(--sans);min-height:44px;padding:.5rem 1.1rem;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;border-radius:6px}
+.tabs button[aria-selected="true"]{background:var(--blue);color:#fff;border-color:var(--blue)}
+.track{position:relative;height:10px;background:var(--line);margin:0 0 .5rem}
+.track b{position:absolute;top:0;height:100%;background:var(--amber);transition:left .35s ease,width .35s ease}
+.axis{display:flex;justify-content:space-between;font:400 .85rem var(--mono);color:var(--muted);margin-bottom:1.5rem}
+.panel{background:var(--surface);padding:1.75rem}
+.panel .yr{font:500 .95rem var(--mono);color:var(--blue)}
+.panel h3{font:700 1.9rem/1.15 var(--sans);margin:.2rem 0 .5rem}
+.panel p{margin:0 0 1.1rem;color:var(--muted);max-width:40rem}
+.panel h4{font:600 1.05rem var(--sans);margin:0 0 .4rem}
+.panel ul{margin:0 0 1.1rem;padding-left:1.2rem}.panel li{margin-bottom:.3rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.75rem}
+.grid b{font:700 1.2rem var(--sans);display:block;margin-bottom:.2rem}.grid span{color:var(--muted)}
+footer{padding:2.5rem 0 3.5rem;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+@media (max-width:720px){.hero{grid-template-columns:1fr;padding-top:1rem}.hero svg{max-width:13rem;order:-1}.panel{padding:1.25rem}}
+@media (prefers-reduced-motion:reduce){.track b{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">Jejak Teknologi</div>
+  <main>
+    <div class="hero">
+      <div>
+        <h1>Dua abad perubahan, makin lama makin cepat.</h1>
+        <p>Dari mesin uap hingga kecerdasan buatan, setiap era membangun di atas era sebelumnya. Pilih satu era di bawah untuk melihat penemuan kuncinya.</p>
+      </div>
+      <svg viewBox="0 0 220 200" role="img" aria-label="Grafik tangga yang menanjak, menggambarkan kemajuan teknologi">
+        <g fill="none" stroke="var(--line)" stroke-width="1"><path d="M20 180H210M20 180V10"/></g>
+        <polyline points="20,170 55,165 85,150 115,128 145,95 175,55 205,15" fill="none" stroke="var(--blue)" stroke-width="4" stroke-linejoin="round"/>
+        <g fill="var(--amber)"><circle cx="55" cy="165" r="6"/><circle cx="85" cy="150" r="6"/><circle cx="115" cy="128" r="6"/><circle cx="145" cy="95" r="6"/><circle cx="175" cy="55" r="6"/><circle cx="205" cy="15" r="6"/></g>
+      </svg>
+    </div>
+
+    <section aria-labelledby="h-era">
+      <h2 id="h-era">Enam era teknologi</h2>
+      <p class="lead">Garis waktu di bawah menunjukkan posisi era terpilih antara tahun 1760 dan 2026.</p>
+      <div class="tabs" role="tablist" id="tabs" aria-label="Era teknologi"></div>
+      <div class="track" aria-hidden="true"><b id="seg"></b></div>
+      <div class="axis" aria-hidden="true"><span>1760</span><span>1900</span><span>2026</span></div>
+      <div class="panel" role="tabpanel" aria-live="polite">
+        <div class="yr" id="yr"></div>
+        <h3 id="nama"></h3>
+        <p id="desc"></p>
+        <h4>Penemuan kunci</h4>
+        <ul id="kunci"></ul>
+        <h4>Dampaknya</h4>
+        <p id="dampak" style="margin:0"></p>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-pola">
+      <h2 id="h-pola">Pola yang berulang</h2>
+      <p class="lead">Meski alatnya berganti, ada beberapa kecenderungan yang muncul di setiap era.</p>
+      <div class="grid">
+        <div><b>Semakin terjangkau</b><span>Teknologi yang dulu hanya dimiliki lembaga besar, seperti komputer, lambat laun masuk ke rumah tangga.</span></div>
+        <div><b>Saling menumpuk</b><span>Internet bergantung pada komputer, ponsel pintar bergantung pada internet, dan AI bergantung pada ketiganya.</span></div>
+        <div><b>Mengubah pekerjaan</b><span>Beberapa pekerjaan menghilang, sementara jenis pekerjaan baru muncul yang sebelumnya tidak terbayangkan.</span></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-cermat">
+      <h2 id="h-cermat">Hal yang perlu dicermati</h2>
+      <p class="lead">Kemajuan membawa manfaat sekaligus pertanyaan baru.</p>
+      <div class="grid">
+        <div><b>Privasi data</b><span>Layanan digital mengumpulkan banyak data pribadi. Pahami izin yang Anda berikan.</span></div>
+        <div><b>Kesenjangan digital</b><span>Tidak semua orang punya akses yang sama terhadap internet dan perangkat.</span></div>
+        <div><b>Dampak lingkungan</b><span>Pusat data dan perangkat elektronik menggunakan energi dan menghasilkan limbah.</span></div>
+      </div>
+    </section>
+  </main>
+  <footer>Informasi ini ringkasan umum. Tahun yang dicantumkan merupakan patokan, bukan batas yang tegas.</footer>

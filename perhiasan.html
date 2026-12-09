@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mengenal Perhiasan — Logam, Permata, dan Perawatan</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,600&family=Karla:wght@400;500&display=swap">
+<style>
+:root{box-sizing:border-box;--bg:#ece9f1;--surface:#f8f7fb;--ink:#231a33;--muted:#5a5068;--em:#0d7566;--line:#cfc9da;
+--serif:"Bodoni Moda",Georgia,serif;--sans:"Karla",system-ui,-apple-system,sans-serif;
+padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17111f;--surface:#241b31;--ink:#f0ecf6;--muted:#b4a9c4;--em:#4fd1b8;--line:#3a2f4b}}
+:root[data-theme="dark"]{--bg:#17111f;--surface:#241b31;--ink:#f0ecf6;--muted:#b4a9c4;--em:#4fd1b8;--line:#3a2f4b}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--sans)}
+:focus-visible{outline:2px solid var(--em);outline-offset:3px}
+.wrap{max-width:66rem;margin:0 auto;padding:0 1.25rem}
+.top{padding:1.25rem 0;font:600 1.3rem var(--serif)}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:2.5rem;align-items:center;padding:2.5rem 0 3.5rem}
+h1{font:600 clamp(2.4rem,6.5vw,4.4rem)/1.08 var(--serif);margin:0 0 1.1rem}
+.hero p{color:var(--muted);max-width:31rem;margin:0}
+.hero svg{width:100%;max-width:20rem;margin:0 auto;display:block}
+section{padding:3rem 0;border-top:1px solid var(--line)}
+h2{font:600 clamp(1.7rem,4vw,2.4rem)/1.12 var(--serif);margin:0 0 .6rem}
+.lead{color:var(--muted);max-width:34rem;margin:0 0 1.75rem}
+.row{display:grid;grid-template-columns:9rem 1fr;gap:1rem;padding:1.1rem 0;border-bottom:1px solid var(--line)}
+.row h3{font:600 1.35rem var(--serif);margin:0}.row p{margin:0;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.75rem}
+.grid b{font:600 1.25rem var(--serif);display:block;margin-bottom:.2rem}.grid span{color:var(--muted)}
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.tabs button{font:500 1rem var(--sans);min-height:44px;padding:.55rem 1.2rem;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;border-radius:999px}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.panel{display:grid;grid-template-columns:7rem 1fr;gap:1.75rem;background:var(--surface);padding:1.75rem}
+.dot{width:7rem;height:7rem;border-radius:50%;clip-path:polygon(25% 5%,75% 5%,100% 38%,50% 100%,0 38%);transition:background .3s}
+.panel h3{font:600 1.8rem var(--serif);margin:0 0 .4rem}.panel p{margin:0 0 1rem;color:var(--muted)}
+.scale{display:grid;grid-template-columns:8.5rem 1fr 3.5rem;gap:.75rem;align-items:center}
+.scale i{display:block;height:8px;background:var(--line)}
+.scale i b{display:block;height:100%;background:var(--em);transition:width .3s}
+.note{margin:.9rem 0 0;font-size:.95rem;color:var(--muted)}
+footer{padding:2.5rem 0 3.5rem;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+@media (max-width:720px){.hero{grid-template-columns:1fr;padding-top:1rem}.hero svg{max-width:12rem;order:-1}.row{grid-template-columns:1fr;gap:.2rem}.panel{grid-template-columns:1fr;padding:1.25rem}.dot{width:5rem;height:5rem}.scale{grid-template-columns:1fr 3.5rem}.scale span{grid-column:1/-1}}
+@media (prefers-reduced-motion:reduce){.dot,.scale i b{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">Mengenal Perhiasan</div>
+  <main>
+    <div class="hero">
+      <div>
+        <h1>Memahami apa yang Anda kenakan.</h1>
+        <p>Dari logam hingga batu permata, setiap perhiasan punya sifat yang menentukan keindahan, ketahanan, dan cara merawatnya. Panduan singkat ini menjelaskan dasar-dasarnya.</p>
+      </div>
+      <svg viewBox="0 0 200 200" role="img" aria-label="Ilustrasi cincin dengan batu permata">
+        <circle cx="100" cy="125" r="55" fill="none" stroke="#c9a24a" stroke-width="14"/>
+        <circle cx="100" cy="125" r="55" fill="none" stroke="#f1dc9a" stroke-width="3" stroke-dasharray="40 300" stroke-dashoffset="-10"/>
+        <polygon points="78,48 122,48 138,68 100,102 62,68" fill="#4fd1b8"/>
+        <polygon points="78,48 100,68 62,68" fill="#a9f0e1"/>
+        <polygon points="122,48 138,68 100,68" fill="#0d7566"/>
+        <polygon points="78,48 122,48 100,68" fill="#e4fffa"/>
+        <polygon points="62,68 100,102 100,68" fill="#2aa593"/>
+        <polygon points="138,68 100,102 100,68" fill="#0f8d7b"/>
+      </svg>
+    </div>
+
+    <section aria-labelledby="h-jenis">
+      <h2 id="h-jenis">Jenis perhiasan</h2>
+      <p class="lead">Empat bentuk yang paling umum dan fungsinya.</p>
+      <div class="row"><h3>Cincin</h3><p>Dipakai di jari. Cincin sering menandai peristiwa penting seperti pernikahan dan pertunangan. Ukuran jari bisa berubah, jadi ukur di sore hari.</p></div>
+      <div class="row"><h3>Kalung</h3><p>Dikenakan di leher, dari rantai tipis hingga liontin besar. Panjangnya menentukan posisi jatuh di dada.</p></div>
+      <div class="row"><h3>Anting</h3><p>Dipasang di daun telinga. Tipe stud menempel, hoop melingkar, dan drop menjuntai. Bahan hipoalergenik cocok untuk telinga sensitif.</p></div>
+      <div class="row"><h3>Gelang</h3><p>Dikenakan di pergelangan tangan. Bangle kaku berbentuk lingkaran, sedangkan gelang rantai lebih lentur dan mudah disesuaikan.</p></div>
+    </section>
+
+    <section aria-labelledby="h-logam">
+      <h2 id="h-logam">Logam yang dipakai</h2>
+      <p class="lead">Logam menjadi kerangka perhiasan, dan sifatnya memengaruhi warna serta ketahanan.</p>
+      <div class="grid">
+        <div><b>Emas</b><span>Tidak berkarat dan mudah dibentuk. Emas murni terlalu lunak, jadi dicampur logam lain. Ukuran kemurniannya disebut karat.</span></div>
+        <div><b>Perak</b><span>Putih terang dan ringan. Perak mudah menghitam karena bereaksi dengan udara, tetapi bisa dibersihkan kembali.</span></div>
+        <div><b>Platina</b><span>Putih alami, padat, dan sangat tahan. Warnanya tidak memudar sehingga sering dipilih untuk menyangga batu berharga.</span></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-batu">
+      <h2 id="h-batu">Batu permata dan kekerasannya</h2>
+      <p class="lead">Skala Mohs menilai ketahanan batu terhadap goresan, dari 1 (paling lunak) sampai 10 (paling keras).</p>
+      <div class="tabs" role="tablist" id="tabs" aria-label="Jenis batu permata"></div>
+      <div class="panel" role="tabpanel" aria-live="polite">
+        <div class="dot" id="dot"></div>
+        <div>
+          <h3 id="nama"></h3>
+          <p id="desc"></p>
+          <div class="scale"><span>Kekerasan Mohs</span><i><b id="bar"></b></i><span id="val"></span></div>
+          <p class="note" id="tip"></p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-4c">
+      <h2 id="h-4c">Cara menilai berlian</h2>
+      <p class="lead">Mutu berlian dinilai dari empat hal yang disebut 4C.</p>
+      <div class="grid">
+        <div><b>Carat (berat)</b><span>Satu karat setara 0,2 gram. Berat tidak sama dengan ukuran tampak, karena bentuk potongan ikut berpengaruh.</span></div>
+        <div><b>Cut (potongan)</b><span>Ketepatan sudut faset menentukan seberapa baik cahaya dipantulkan. Potongan yang baik membuat berlian tampak berkilau.</span></div>
+        <div><b>Color (warna)</b><span>Dinilai dari D (tak berwarna) sampai Z (kekuningan). Semakin bening, semakin langka.</span></div>
+        <div><b>Clarity (kejernihan)</b><span>Menilai ada tidaknya inklusi atau noda kecil di dalam dan permukaan batu.</span></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-rawat">
+      <h2 id="h-rawat">Perawatan dasar</h2>
+      <p class="lead">Kebiasaan sederhana menjaga perhiasan tetap indah.</p>
+      <div class="grid">
+        <div><b>Lepas saat beraktivitas</b><span>Lepas saat berenang, berolahraga, atau mencuci piring agar terhindar dari benturan dan bahan kimia.</span></div>
+        <div><b>Bersihkan lembut</b><span>Gunakan air hangat, sabun lembut, dan sikat bulu halus. Keringkan dengan kain bersih.</span></div>
+        <div><b>Simpan terpisah</b><span>Letakkan tiap potong di kantong atau kotak sendiri agar tidak saling menggores.</span></div>
+        <div><b>Periksa berkala</b><span>Minta pengrajin mengecek kekuatan cakar dan pengait setahun sekali.</span></div>
+      </div>
+    </section>
+  </main>
+  <footer>Informasi ini bersifat umum dan tidak memuat harga.</footer>
+</div>
+
+<script>
+(function(){
+  var G=[
+    {id:"berlian",n:"Berlian",c:"#cfe6f7",lo:10,hi:10,d:"Terbentuk dari karbon murni dan menjadi mineral alami paling keras. Kilau tinggi karena pantulan cahaya yang kuat.",t:"Sangat tahan gores, tetapi tetap bisa pecah jika terbentur keras pada sisi tertentu."},
+    {id:"safir",n:"Safir dan rubi",c:"#3c5fb0",lo:9,hi:9,d:"Keduanya adalah korundum. Rubi berwarna merah, sedangkan safir hadir dalam biru dan banyak warna lain.",t:"Cukup keras untuk dipakai harian, cocok untuk cincin."},
+    {id:"zamrud",n:"Zamrud",c:"#1f9a6b",lo:7.5,hi:8,d:"Hijau pekat dari mineral beril. Hampir selalu memiliki inklusi halus yang dianggap bagian dari karakternya.",t:"Keras tetapi rapuh karena banyak retakan dalam. Hindari pembersih ultrasonik."},
+    {id:"opal",n:"Opal",c:"#b9a6e8",lo:5.5,hi:6.5,d:"Memantulkan kilatan warna pelangi dan mengandung air di dalam strukturnya.",t:"Mudah retak jika kering atau terkena perubahan suhu mendadak."},
+    {id:"mutiara",n:"Mutiara",c:"#efe8dc",lo:2.5,hi:4.5,d:"Dibentuk oleh kerang dalam lapisan nacre. Satu-satunya permata dari makhluk hidup yang umum dipakai.",t:"Sangat lunak dan peka terhadap asam serta parfum. Pakai terakhir, lepas pertama."}
+  ];
+  var tabs=document.getElementById("tabs");
+  G.forEach(function(g){
+    var b=document.createElement("button");b.setAttribute("role","tab");b.textContent=g.n;b.dataset.id=g.id;
+    b.addEventListener("click",function(){show(g.id)});tabs.appendChild(b);
+  });
+  function show(id){
+    var g=G.filter(function(x){return x.id===id})[0];
+    document.getElementById("nama").textContent=g.n;
+    document.getElementById("desc").textContent=g.d;
+    document.getElementById("tip").textContent=g.t;
+    document.getElementById("dot").style.background=g.c;
+    document.getElementById("bar").style.width=(g.hi*10)+"%";
+    document.getElementById("val").textContent=(g.lo===g.hi?g.lo:g.lo+"–"+g.hi).toString().replace(/\./g,",");
+    Array.prototype.forEach.call(tabs.children,function(b){b.setAttribute("aria-selected",b.dataset.id===id?"true":"false")});
+  }
+  show("berlian");
+})();
+</script>
+</body>
+</html>

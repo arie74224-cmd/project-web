@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mengenal Kain — Panduan Memilih Bahan</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Public+Sans:wght@400;500&display=swap">
+<style>
+:root{box-sizing:border-box;--bg:#e8ebe3;--surface:#f6f7f2;--ink:#1b2540;--muted:#505a6e;--madder:#a63a2b;--line:#c6cbbd;
+--serif:"Fraunces",Georgia,serif;--sans:"Public Sans",system-ui,-apple-system,sans-serif;
+padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121a2e;--surface:#1b2542;--ink:#edf0f6;--muted:#a8b2c8;--madder:#e2806e;--line:#2f3b5c}}
+:root[data-theme="dark"]{--bg:#121a2e;--surface:#1b2542;--ink:#edf0f6;--muted:#a8b2c8;--madder:#e2806e;--line:#2f3b5c}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--sans)}
+:focus-visible{outline:2px solid var(--madder);outline-offset:3px}
+.wrap{max-width:66rem;margin:0 auto;padding:0 1.25rem}
+.top{padding:1.25rem 0;font:600 1.3rem var(--serif)}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:2.5rem;align-items:center;padding:2.5rem 0 3.5rem}
+h1{font:600 clamp(2.5rem,7vw,4.6rem)/1.04 var(--serif);margin:0 0 1.1rem;letter-spacing:-.015em}
+.hero p{color:var(--muted);max-width:31rem;margin:0}
+.cloth{aspect-ratio:1/1;width:100%;max-width:22rem;margin:0 auto;border:10px solid var(--surface);box-shadow:0 0 0 1px var(--line)}
+section{padding:3rem 0;border-top:1px solid var(--line)}
+h2{font:600 clamp(1.8rem,4vw,2.5rem)/1.1 var(--serif);margin:0 0 .6rem}
+.lead{color:var(--muted);max-width:34rem;margin:0 0 1.75rem}
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.tabs button{font:500 1rem var(--sans);min-height:44px;padding:.55rem 1.2rem;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;border-radius:999px}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.panel{display:grid;grid-template-columns:14rem 1fr;gap:2rem;background:var(--surface);padding:1.75rem}
+.swatch{aspect-ratio:1/1;width:100%}
+.panel h3{font:600 1.9rem var(--serif);margin:0 0 .4rem}
+.panel p{margin:0 0 1.1rem;color:var(--muted)}
+.meter{display:grid;grid-template-columns:7rem 1fr;gap:.75rem;align-items:center;margin-bottom:.5rem}
+.meter i{display:block;height:8px;background:var(--line)}
+.meter i b{display:block;height:100%;background:var(--madder);transition:width .3s ease}
+dl{margin:1.1rem 0 0;display:grid;grid-template-columns:7rem 1fr;gap:.35rem .75rem}
+dt{color:var(--muted)}dd{margin:0}
+.weaves{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:2rem}
+.weaves b{font:600 1.3rem var(--serif);display:block;margin-bottom:.2rem}
+.weaves span{color:var(--muted)}
+footer{padding:2.5rem 0 3.5rem;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+/* pola tenunan */
+.p-katun{background:repeating-linear-gradient(0deg,#f1ede2 0 3px,#dcd5c3 3px 6px),repeating-linear-gradient(90deg,#f1ede280 0 3px,#dcd5c380 3px 6px);background-blend-mode:multiply}
+.p-linen{background:repeating-linear-gradient(0deg,#d8cdb4 0 2px,#e9e0cb 2px 7px,#cfc3a8 7px 8px),repeating-linear-gradient(90deg,#ffffff30 0 5px,#8a7a5a30 5px 6px)}
+.p-sutra{background:linear-gradient(135deg,#7b1e3a 0%,#d96a86 30%,#7b1e3a 48%,#e89bb0 70%,#7b1e3a 100%)}
+.p-wol{background:repeating-linear-gradient(45deg,#2c3a63 0 3px,#3d4f82 3px 6px),repeating-linear-gradient(-45deg,#ffffff18 0 1px,transparent 1px 6px);background-blend-mode:overlay}
+.p-poliester{background:repeating-linear-gradient(0deg,#1f6f78 0 1px,#2a8c97 1px 3px),repeating-linear-gradient(90deg,#00000018 0 1px,transparent 1px 3px)}
+@media (max-width:720px){.hero{grid-template-columns:1fr;padding-top:1rem}.cloth{max-width:14rem;order:-1}.panel{grid-template-columns:1fr;padding:1.25rem}.swatch{max-width:11rem}}
+@media (prefers-reduced-motion:reduce){.meter i b{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">Benang &amp; Serat</div>
+  <main>
+    <div class="hero">
+      <div>
+        <h1>Kain yang tepat membuat pakaian terasa benar.</h1>
+        <p>Setiap kain punya sifat sendiri: ada yang sejuk, ada yang hangat, ada yang tahan lama. Pilih satu di bawah untuk melihat sifat dan cara merawatnya.</p>
+      </div>
+      <div class="cloth p-linen" id="hero-cloth" role="img" aria-label="Sampel tenunan kain"></div>
+    </div>
+
+    <section aria-labelledby="h-jenis">
+      <h2 id="h-jenis">Lima kain yang paling sering dipakai</h2>
+      <p class="lead">Nilai 1 sampai 5. Semakin penuh batangnya, semakin kuat sifat itu.</p>
+      <div class="tabs" role="tablist" id="tabs" aria-label="Jenis kain"></div>
+      <div class="panel" role="tabpanel" aria-live="polite">
+        <div class="swatch" id="swatch"></div>
+        <div>
+          <h3 id="nama"></h3>
+          <p id="asal"></p>
+          <div id="meters"></div>
+          <dl><dt>Cocok untuk</dt><dd id="guna"></dd><dt>Perawatan</dt><dd id="rawat"></dd></dl>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-anyam">
+      <h2 id="h-anyam">Cara benang dianyam menentukan rasa kain</h2>
+      <p class="lead">Dua kain dari serat yang sama bisa terasa berbeda karena anyamannya.</p>
+      <div class="weaves">
+        <div><b>Anyaman polos</b><span>Benang naik-turun bergantian satu per satu. Rata, kuat, dan murah. Dipakai pada kemeja dan sprei.</span></div>
+        <div><b>Anyaman keper</b><span>Benang melompati dua atau lebih, membentuk garis diagonal. Lebih lentur dan tahan kotor. Contohnya denim.</span></div>
+        <div><b>Anyaman satin</b><span>Benang panjang mengambang di permukaan sehingga licin dan mengilap, tapi mudah tersangkut.</span></div>
+      </div>
+    </section>
+  </main>
+  <footer>Halaman ini bersifat informasi umum. Selalu ikuti label perawatan pada pakaian Anda.</footer>
+</div>
+
+<script>
+(function(){
+  var K=[
+    {id:"katun",n:"Katun",a:"Serat alami dari buah tanaman kapas.",m:[5,2,3],g:"Kaus, kemeja, sprei, pakaian bayi",r:"Cuci mesin 30–40°C. Bisa menyusut pada panas tinggi."},
+    {id:"linen",n:"Linen",a:"Serat alami dari batang tanaman rami (flax).",m:[5,1,4],g:"Kemeja santai, taplak, pakaian cuaca panas",r:"Cuci air dingin, setrika saat masih lembap. Mudah kusut."},
+    {id:"sutra",n:"Sutra",a:"Serat alami dari kepompong ulat sutra.",m:[3,3,2],g:"Blus, selendang, gaun, kain dasi",r:"Cuci tangan dengan sabun lembut. Jemur di tempat teduh."},
+    {id:"wol",n:"Wol",a:"Serat alami dari bulu domba.",m:[4,5,3],g:"Sweter, jas, mantel, kaus kaki tebal",r:"Cuci air dingin dan jangan diperas. Keringkan secara mendatar."},
+    {id:"poliester",n:"Poliester",a:"Serat buatan dari bahan dasar minyak bumi.",m:[1,3,5],g:"Pakaian olahraga, jaket, seragam, tirai",r:"Cuci mesin, cepat kering. Hindari setrika terlalu panas."}
+  ];
+  var L=["Daya serap","Kehangatan","Kekuatan"];
+  var tabs=document.getElementById("tabs");
+  K.forEach(function(k){
+    var b=document.createElement("button");b.setAttribute("role","tab");b.textContent=k.n;b.dataset.id=k.id;
+    b.addEventListener("click",function(){show(k.id)});tabs.appendChild(b);
+  });
+  function show(id){
+    var k=K.filter(function(x){return x.id===id})[0];
+    document.getElementById("nama").textContent=k.n;
+    document.getElementById("asal").textContent=k.a;
+    document.getElementById("guna").textContent=k.g;
+    document.getElementById("rawat").textContent=k.r;
+    document.getElementById("swatch").className="swatch p-"+id;
+    document.getElementById("hero-cloth").className="cloth p-"+id;
+    document.getElementById("meters").innerHTML=L.map(function(l,i){
+      return '<div class="meter"><span>'+l+'</span><i><b style="width:'+(k.m[i]*20)+'%"></b></i></div>';
+    }).join("");
+    Array.prototype.forEach.call(tabs.children,function(b){b.setAttribute("aria-selected",b.dataset.id===id?"true":"false")});
+  }
+  show("linen");
+})();
+</script>
+</body>
+</html>
